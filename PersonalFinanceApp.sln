@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Finance.Api", "Finance.Api\Finance.Api.csproj", "{9D3FCED4-E808-4E19-860F-28BA46C6E327}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{D1961425-25BB-4DEB-A255-F41B44C230A1}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9D3FCED4-E808-4E19-860F-28BA46C6E327}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9D3FCED4-E808-4E19-860F-28BA46C6E327}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9D3FCED4-E808-4E19-860F-28BA46C6E327}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9D3FCED4-E808-4E19-860F-28BA46C6E327}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "/Users/vaishalikinkar/Projects/PersonalFinanceApp/Finance.Api/obj/Debug/net8.0/scopedcss/projectbundle/Finance.Api.bundle.scp.css",
+      "PackagePath": "staticwebassets/Finance.Api.bundle.scp.css"
+    },
+    {
+      "Id": "/Users/vaishalikinkar/Projects/PersonalFinanceApp/Finance.Api/wwwroot/app.css",
+      "PackagePath": "staticwebassets/app.css"
+    },
+    {
+      "Id": "/Users/vaishalikinkar/Projects/PersonalFinanceApp/Finance.Api/wwwroot/bootstrap/bootstrap.min.css",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css"
+    },
+    {
+      "Id": "/Users/vaishalikinkar/Projects/PersonalFinanceApp/Finance.Api/wwwroot/bootstrap/bootstrap.min.css.map",
+      "PackagePath": "staticwebassets/bootstrap/bootstrap.min.css.map"
+    },
+    {
+      "Id": "/Users/vaishalikinkar/Projects/PersonalFinanceApp/Finance.Api/wwwroot/favicon.png",
+      "PackagePath": "staticwebassets/favicon.png"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Finance.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Finance.Api.props",
+      "PackagePath": "build\\Finance.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Finance.Api.props",
+      "PackagePath": "buildMultiTargeting\\Finance.Api.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Finance.Api.props",
+      "PackagePath": "buildTransitive\\Finance.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

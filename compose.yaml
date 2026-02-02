@@ -1,0 +1,46 @@
+﻿# services:
+#   personalfinanceapp:
+#     image: personalfinanceapp
+#     build:
+#       context: .
+#       dockerfile: PersonalFinanceApp/Dockerfile
+
+
+version: "3.8"
+
+services:
+  db:
+    image: postgres:15-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: personal_finance_db
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d personal_finance_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: Finance.Api/Dockerfile
+      args:
+        BUILD_CONFIGURATION: Debug
+    environment:
+      - ConnectionStrings__DefaultConnection=Host=db;Port=5432;Database=personal_finance_db;Username=postgres;Password=postgres
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    ports:
+      - "8080:8080"
+      - "8081:8081"
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:
+
+
